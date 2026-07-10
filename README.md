@@ -1,5 +1,10 @@
 # Terminal Snake (C++17)
 
+![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=c%2B%2B&logoColor=white)
+![CMake](https://img.shields.io/badge/build-CMake-064F8C?logo=cmake&logoColor=white)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-2EA44F)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 A cross-platform Snake game that runs entirely in the terminal.
 
 ## Build
@@ -44,6 +49,17 @@ cmake --build build
 | `+` / `-`     | Faster / slower |
 | `R`           | Restart (works any time) |
 | `Q`           | Quit |
+
+## Tech stack
+
+| Area | Choice |
+|------|--------|
+| Language | C++17 |
+| Build | CMake (also plain `cl` / `g++` / `clang++`) |
+| Terminal I/O | Raw mode + ANSI escapes — `conio.h` on Windows, `termios` + `poll` on POSIX |
+| Random | `std::mt19937` |
+| Timing | `std::chrono::steady_clock` (fixed-step loop) |
+| Platforms | Windows 10+, Linux, macOS |
 
 ## How it works
 
