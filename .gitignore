@@ -1,0 +1,157 @@
+# ============================================================
+# SnakeGame — .gitignore
+# C++ project (CMake). Covers build output, tooling, and OS junk.
+# ============================================================
+
+# --- Claude Code --------------------------------------------
+.claude/
+
+# --- Build directories (CMake, Make, etc.) -----------------
+build/
+out/
+cmake-build-*/
+_build/
+bin/
+obj/
+libs/
+
+# --- Compiled binaries & executables -----------------------
+# Built game executable
+snake.exe
+snake
+
+# Generic compiled artifacts
+*.exe
+*.out
+*.app
+*.run
+
+# --- Object files & linker output --------------------------
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exp
+*.ilk
+*.pdb
+*.res
+*.def
+
+# --- Precompiled headers -----------------------------------
+*.gch
+*.pch
+
+# --- CMake artifacts ---------------------------------------
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+CMakeTmp/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Makefile
+*.cmake.user
+.cache/
+
+# --- Testing / coverage ------------------------------------
+Testing/
+*.gcda
+*.gcno
+*.gcov
+*.info
+coverage/
+lcov*/
+
+# --- Compiler & tool caches --------------------------------
+.clangd/
+.clang-format
+.clang-tidy
+.cache/
+*.tags
+tags
+
+# --- Editor / IDE ------------------------------------------
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# CLion / JetBrains
+.idea/
+*.iml
+*.iws
+
+# Code::Blocks
+*.cbp
+*.depend
+*.layout
+
+# Eclipse
+.project
+.cproject
+.settings/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Emacs / Nano
+*.swp
+*.swo
+*~
+*.tmp
+
+# --- OS junk -----------------------------------------------
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# --- Logs & temp -------------------------------------------
+*.log
+*.tmp
+*.bak
+*.orig
+core
+core.*
+crashdump*
+
+# --- Distribution / package output ------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+dist/
+release/
